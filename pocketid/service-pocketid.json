@@ -63,7 +63,7 @@
             "POST_START": []
         },
         {
-            "IMAGE": "11notes/pocket-id:1",
+            "IMAGE": "11notes/pocket-id:2.6.2",
             "UPDATE": "true",
             "NAME": "pocketidapp",
             "DNS": [
