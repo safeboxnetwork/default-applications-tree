@@ -49,10 +49,10 @@
                     "CHAIN": "DOCKER-USER"
                 },
                 {
-                    "SOURCE": "coredns"
+                    "SOURCE": "openwebui-app"
                 },
                 {
-                    "TARGET": "openwebui-app"
+                    "TARGET": "coredns"
                 },
                 {
                     "TYPE": "udp"
