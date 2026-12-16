@@ -38,6 +38,13 @@
             "value": "",
             "required": "true",
             "generated": "random|sha256|20"
+        },
+                {
+            "description": "Secret key",
+            "key": "ENCRYPTION_KEY",
+            "value": "",
+            "required": "true",
+            "generated": "openssl|hex|32"
         }
     ]
 }
