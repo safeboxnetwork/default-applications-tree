@@ -94,7 +94,7 @@
         {
             "description": "Enable OIDC provider settings",
             "key": "ENABLE_OIDC_PERSISTENT_CONFIG",
-            "value": "false,true",
+            "value": "False,True",
             "type": "select",
             "required": "true",
             "advanced": "true",
