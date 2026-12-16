@@ -156,6 +156,9 @@
                     "EXEC": "/ready.sh"
                 }
             ],
+			"ENVS": [
+				{ "PHP_MEMORY_LIMIT": "#PHP_MEMORY_LIMIT" }
+			],
             "ENV_FILES": [
                 "/etc/user/secret/nextcloud/nextcloud.json"
             ],
