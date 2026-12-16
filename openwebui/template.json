@@ -92,6 +92,14 @@
             "generated": "openssl|hex|32"
         },
         {
+            "description": "Enable OIDC provider settings",
+            "key": "ENABLE_OAUTH_PERSISTENT_CONFIG",
+            "value": "false,true",
+            "type": "select",
+            "advanced": "true",
+            "info": "This option enable permanent OIDC provider settings via web UI"
+        },
+        {
             "description": "Postgres database name",
             "key": "POSTGRES_DB",
             "value": "",
