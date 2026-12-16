@@ -34,7 +34,7 @@
             "DEPEND": "null",
             "START_ON_BOOT": "false",
             "ENTRYPOINT": "sh -c",
-            "CMD": "mkdir -p /etc/user/data/nextcloud/db && mkdir -p /etc/user/data/nextcloud/apps && mkdir -p /etc/user/data/nextcloud/config && mkdir -p /etc/user/data/nextcloud/data && chmod 777 -R /etc/user/data/nextcloud && chmod 0770 -R /etc/user/data/nextcloud/data && chown -R 82:82 /etc/user/data/nextcloud/data && chown -R 82:82 /etc/user/data/nextcloud/apps && chown -R 82:82 /etc/user/data/nextcloud/config",
+            "CMD": "mkdir -p /etc/user/data/nextcloud/db && mkdir -p /etc/user/data/nextcloud/apps && mkdir -p /etc/user/data/nextcloud/config && mkdir -p /etc/user/data/nextcloud/data && chmod 777 -R /etc/user/data/nextcloud && chmod 0770 -R /etc/user/data/nextcloud/data && chown -R 82:82 /etc/user/data/nextcloud/data && chown -R 82:82 /etc/user/data/nextcloud/apps && chown -R 82:82 /etc/user/data/nextcloud/config && mkdir -p /etc/user/data/nextcloud/php-config && printf '[www]\\npm = dynamic\\npm.max_children = 16\\npm.start_servers = 4\\npm.min_spare_servers = 2\\npm.max_spare_servers = 8\\npm.max_requests = 500\\n' > /etc/user/data/nextcloud/php-config/zz-custom.conf && printf 'memory_limit=1024M\\n' > /etc/user/data/nextcloud/php-config/zz-nextcloud.ini && chmod 0644 /etc/user/data/nextcloud/php-config/zz-custom.conf /etc/user/data/nextcloud/php-config/zz-nextcloud.ini",
             "PRE_START": "null",
             "POST_START": "null"
         },
@@ -105,7 +105,7 @@
             "IMAGE": "nextcloud:#VERSION",
             "UPDATE": "true",
             "NAME": "nextcloudphp-fpm",
-            "MEMORY": "1024M",
+            "MEMORY": "2048M",
             "NETWORK": "nextcloud-net",
             "SELECTOR": "nextcloudphp-fpm",
             "DNS": [
@@ -131,6 +131,11 @@
                     "SOURCE": "/etc/user/data/nextcloud/data",
                     "DEST": "/var/data",
                     "TYPE": "rw"
+                },
+                {
+                    "SOURCE": "/etc/user/data/nextcloud/php-config",
+                    "DEST": "/etc/php-config",
+                    "TYPE": "ro"
                 }
             ],
             "PORTS": [
@@ -157,7 +162,8 @@
             "EXTRA": "--restart always",
             "DEPEND": "null",
             "START_ON_BOOT": "false",
-            "CMD": "null",
+            "ENTRYPOINT": "sh -c",
+            "CMD": "cp /etc/php-config/zz-custom.conf /usr/local/etc/php-fpm.d/zz-custom.conf && cp /etc/php-config/zz-nextcloud.ini /usr/local/etc/php/conf.d/zz-nextcloud.ini && exec /entrypoint.sh php-fpm",
             "PRE_START": [
                 "firewall-nextcloud-server-dns"
             ],
