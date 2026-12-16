@@ -92,15 +92,6 @@
             "generated": "openssl|hex|32"
         },
         {
-            "description": "Enable OIDC provider settings",
-            "key": "ENABLE_OIDC_PERSISTENT_CONFIG",
-            "value": "False,True",
-            "type": "select",
-            "required": "true",
-            "advanced": "true",
-            "info": "This option enable permanent OIDC provider settings via web UI"
-        },
-        {
             "description": "Postgres database name",
             "key": "POSTGRES_DB",
             "value": "",
@@ -162,6 +153,15 @@
             "value": "http://openwebuicrawl4ai-app:11235/crawl",
             "info": "Optional crawl4ai application url, keep it as is, otherwise keep it empty",
             "advanced": "true"
-        }    
+        },
+        {
+            "description": "Enable OIDC provider settings",
+            "key": "ENABLE_OIDC_PERSISTENT_CONFIG",
+            "value": "False,True",
+            "required": "true",
+            "type": "select",
+            "info": "This option enable permanent OIDC provider settings via web UI",
+            "advanced": "true"
+        }
     ]
 }
