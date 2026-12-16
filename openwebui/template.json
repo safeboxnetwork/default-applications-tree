@@ -155,6 +155,15 @@
             "advanced": "true"
         },
         {
+            "description": "Enable persistent configuration settings",
+            "key": "PERSISTENT_CONFIG",
+            "value": "True,False",
+            "required": "true",
+            "type": "select",
+            "info": "This option disable permanent settings, every restarts cause blank site",
+            "advanced": "true"
+        },
+        {
             "description": "Enable OIDC provider settings",
             "key": "ENABLE_OIDC_PERSISTENT_CONFIG",
             "value": "False,True",
