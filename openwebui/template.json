@@ -93,9 +93,10 @@
         },
         {
             "description": "Enable OIDC provider settings",
-            "key": "ENABLE_OAUTH_PERSISTENT_CONFIG",
+            "key": "ENABLE_OIDC_PERSISTENT_CONFIG",
             "value": "false,true",
             "type": "select",
+            "required": "true",
             "advanced": "true",
             "info": "This option enable permanent OIDC provider settings via web UI"
         },
