@@ -207,16 +207,16 @@
             ],
             "ENVS": [
                 {
-                    "ENABLE_PERSISTENT_CONFIG": "#PERSISTENT_CONFIG"
+                    "ENABLE_PERSISTENT_CONFIG": "#ENABLE_PERSISTENT_CONFIG"
                 },
                 {             
-                    "ENABLE_OAUTH_PERSISTENT_CONFIG": "#ENABLE_OIDC_PERSISTENT_CONFIG"
+                    "ENABLE_OAUTH_PERSISTENT_CONFIG": "#ENABLE_OAUTH_PERSISTENT_CONFIG"
                 },
                 {
                     "ENABLE_SIGNUP": "false"
                 },
                 {
-                    "HF_HUB_OFFLINE": "#DISABLE_HUGGINGFACE"
+                    "HF_HUB_OFFLINE": "#HF_HUB_OFFLINE"
                 },
                 {
                     "OPENAI_API_BASE_URL": "#OPENAI_API_BASE_URL"
