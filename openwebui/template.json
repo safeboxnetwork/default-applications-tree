@@ -65,7 +65,7 @@
         },
         {
             "description": "Disable Hugging Face requests",
-            "key": "DISABLE_HUGGINGFACE",
+            "key": "HF_HUB_OFFLINE",
             "value": "1",
             "info": "Set to 1 to disable all outgoing requests to huggingface.co at startup. Set to 0 or leave empty to allow Hugging Face access.",
             "advanced": "true"
@@ -156,7 +156,7 @@
         },
         {
             "description": "Enable persistent configuration settings",
-            "key": "PERSISTENT_CONFIG",
+            "key": "ENABLE_PERSISTENT_CONFIG",
             "value": "True,False",
             "required": "true",
             "type": "select",
@@ -165,11 +165,40 @@
         },
         {
             "description": "Enable OIDC provider settings",
-            "key": "ENABLE_OIDC_PERSISTENT_CONFIG",
+            "key": "ENABLE_OAUTH_PERSISTENT_CONFIG",
             "value": "False,True",
-            "required": "true",
             "type": "select",
             "info": "This option enable permanent OIDC provider settings via web UI",
+            "advanced": "true"
+        },
+        {
+            "description": "Add OIDC client secret",
+            "key": "OAUTH_CLIENT_ID",
+            "value": "openwebui",
+            "info": "the Client ID copied from the Casdoor application",
+            "advanced": "true"
+        },
+        {
+            "description": "Add OIDC client secret",
+            "key": "OAUTH_CLIENT_SECRET",
+            "value": "",
+            "info": "the Client secret copied from the Casdoor application",
+            "advanced": "true",
+            "type": "password"
+        },
+        {
+            "description": "Add OpenID provider URL",
+            "key": "OPENID_PROVIDER_URL",
+            "value": "",
+            "info": "https://<openid provider domain>/.well-known/openid-configuration Casdoor's OIDC discovery endpoint",
+            "advanced": "true"
+        },
+        {
+            "description": "Enable OIDC signup",
+            "key": "ENABLE_OAUTH_SIGNUP",
+            "value": "False,True",
+            "type": "select",
+            "info": "This is an optional oauth definition to enable users via oidc provider",
             "advanced": "true"
         }
     ]
