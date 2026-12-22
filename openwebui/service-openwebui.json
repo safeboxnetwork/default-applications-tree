@@ -215,6 +215,9 @@
                 {
                     "WEBUI_URL": "https://#DOMAIN"
                 },
+                {
+                    "OPENID_REDIRECT_URI": "https://#DOMAIN/oauth/oidc/callback"
+                },
                 { 
                     "OAUTH_SCOPES":	"openid email profile"
                 },
