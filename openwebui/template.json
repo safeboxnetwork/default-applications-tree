@@ -200,6 +200,20 @@
             "type": "select",
             "info": "This is an optional oauth definition to enable users via oidc provider",
             "advanced": "true"
+        },
+        {
+            "description": "Add OpenID provider calback url",
+            "key": "OPENID_REDIRECT_URI",
+            "value": "",
+            "info": "https://you openwebui domain//oauth/oidc/callback's openwebui endpoint",
+            "advanced": "true"
+        },
+        {
+            "description": "Add your OpenID provider name",
+            "key": "OAUTH_PROVIDER_NAME",
+            "value": "",
+            "info": "Optional name of your provider which will be seen at your Openwebui frontpage",
+            "advanced": "true"
         }
     ]
 }
