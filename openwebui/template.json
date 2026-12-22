@@ -167,9 +167,38 @@
             "description": "Enable OIDC provider settings",
             "key": "ENABLE_OAUTH_PERSISTENT_CONFIG",
             "value": "False,True",
-            "required": "true",
             "type": "select",
             "info": "This option enable permanent OIDC provider settings via web UI",
+            "advanced": "true"
+        },
+        {
+            "description": "Add OIDC client secret",
+            "key": "OAUTH_CLIENT_ID",
+            "value": "openwebui",
+            "info": "the Client ID copied from the Casdoor application",
+            "advanced": "true"
+        },
+        {
+            "description": "Add OIDC client secret",
+            "key": "OAUTH_CLIENT_SECRET",
+            "value": "",
+            "info": "the Client secret copied from the Casdoor application",
+            "advanced": "true",
+            "type": "password"
+        },
+        {
+            "description": "Add OpenID provider URL",
+            "key": "OPENID_PROVIDER_URL",
+            "value": "",
+            "info": "https://<openid provider domain>/.well-known/openid-configuration Casdoor's OIDC discovery endpoint",
+            "advanced": "true"
+        },
+        {
+            "description": "Enable OIDC signup",
+            "key": "ENABLE_OAUTH_SIGNUP",
+            "value": "False,True",
+            "type": "select",
+            "info": "This is an optional oauth definition to enable users via oidc provider",
             "advanced": "true"
         }
     ]

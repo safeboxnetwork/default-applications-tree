@@ -213,6 +213,27 @@
                     "ENABLE_OAUTH_PERSISTENT_CONFIG": "#ENABLE_OAUTH_PERSISTENT_CONFIG"
                 },
                 {
+                    "WEBUI_URL": "https://#DOMAIN"
+                },
+                { 
+                    "OAUTH_SCOPES":	"openid email profile"
+                },
+                {
+                    "OAUTH_TOKEN_ENDPOINT_AUTH_METHOD":	"client_secret_post"
+                },
+                {
+                    "WEBUI_SESSION_COOKIE_SAME_SITE": "lax"
+                },
+                {
+                    "WEBUI_AUTH_COOKIE_SAME_SITE": "lax"
+                },
+                {
+                    "WEBUI_SESSION_COOKIE_SECURE":	"true"
+                },
+                {
+                   "WEBUI_AUTH_COOKIE_SECURE": "true"
+                },
+                {
                     "ENABLE_SIGNUP": "false"
                 },
                 {
