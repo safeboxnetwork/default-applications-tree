@@ -202,8 +202,8 @@
             "advanced": "true"
         },
         {
-            "description": "Add OpenID provider URL",
-            "key": "",
+            "description": "Add OpenID provider calback url",
+            "key": "OPENID_REDIRECT_URI",
             "value": "",
             "info": "https://you openwebui domain//oauth/oidc/callback's openwebui endpoint",
             "advanced": "true"
