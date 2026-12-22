@@ -172,7 +172,7 @@
             "advanced": "true"
         },
         {
-            "description": "Add OIDC client secret",
+            "description": "Add OIDC client name",
             "key": "OAUTH_CLIENT_ID",
             "value": "openwebui",
             "info": "the Client ID copied from the Casdoor application",
@@ -190,7 +190,7 @@
             "description": "Add OpenID provider URL",
             "key": "OPENID_PROVIDER_URL",
             "value": "",
-            "info": "https://<openid provider domain>/.well-known/openid-configuration Casdoor's OIDC discovery endpoint",
+            "info": "https://you openid provider domain/.well-known/openid-configuration Casdoor's OIDC discovery endpoint",
             "advanced": "true"
         },
         {
