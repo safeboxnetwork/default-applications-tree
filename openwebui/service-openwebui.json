@@ -185,6 +185,7 @@
             "NAME": "openwebuiapp",
             "MEMORY": "4096M",
             "NETWORK": "openwebui-net",
+            "DNS": ["coredns"],
             "SELECTOR": "openwebui-app",
             "VOLUMES": [
                 {
